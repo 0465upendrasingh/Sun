@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">SignalEdge</string>
+    <string name="nav_pulse">Pulse</string>
+    <string name="nav_signals">Signals</string>
+    <string name="nav_alerts">Alerts</string>
+    <string name="nav_settings">Settings</string>
+    <string name="channel_signals_name">India F&amp;O Signals</string>
+    <string name="channel_signals_desc">Real-time NSE/BSE CE/PE buy, sell, stop-loss, and target-hit alerts.</string>
+    <string name="channel_alerts_name">Price &amp; Technical Alerts</string>
+    <string name="channel_alerts_desc">Custom INR price threshold and RSI alerts on NSE/BSE symbols.</string>
+    <string name="disclaimer_short">Quantitative NSE/BSE signals for educational use only — not SEBI-registered advice.</string>
+    <string name="disclaimer_full">SignalEdge computes technical indicators and theoretical Black-Scholes CE/PE options estimates strictly from Indian NSE/BSE price data for informational and educational purposes. Verify live broker option chain quotes and lot sizes before placing trades.</string>
+    <string name="live_feed">NSE/BSE LIVE</string>
+    <string name="cached_feed">CACHED</string>
+    <string name="refreshing_feed">SYNCING</string>
+    <string name="notif_permission_title">Enable Real-Time Push Alerts</string>
+    <string name="notif_permission_body">Get instant notifications when NSE/BSE CE/PE buy/sell signals flip, stop-loss levels hit, or INR price alerts trigger.</string>
+    <string name="enable_notifications">Enable Alerts</string>
+    <string name="send_test_alert">Send Test Alert</string>
+    <string name="add_ticker">Add NSE/BSE Symbol</string>
+    <string name="new_alert">New Alert</string>
+</resources>

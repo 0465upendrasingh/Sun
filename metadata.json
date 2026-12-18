@@ -1,0 +1,8 @@
+{
+  "name": "Remix SignalEdge",
+  "description": "Indian stock market (NSE/BSE) stocks, index options, and stock options terminal with live CE/PE buy, sell, and stop-loss prices in INR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
